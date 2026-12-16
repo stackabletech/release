@@ -41,37 +41,37 @@ releases:
     description: The July 2026 release
     products:
       airflow:
-        operatorVersion: 26.7.0
+        operatorVersion: 26.7.1
       commons:
-        operatorVersion: 26.7.0
+        operatorVersion: 26.7.1
       druid:
-        operatorVersion: 26.7.0
+        operatorVersion: 26.7.1
       hbase:
-        operatorVersion: 26.7.0
+        operatorVersion: 26.7.1
       hdfs:
-        operatorVersion: 26.7.0
+        operatorVersion: 26.7.1
       hive:
-        operatorVersion: 26.7.0
+        operatorVersion: 26.7.1
       kafka:
-        operatorVersion: 26.7.0
+        operatorVersion: 26.7.1
       listener:
-        operatorVersion: 26.7.0
+        operatorVersion: 26.7.1
       nifi:
-        operatorVersion: 26.7.0
+        operatorVersion: 26.7.1
       opa:
-        operatorVersion: 26.7.0
+        operatorVersion: 26.7.1
       opensearch:
-        operatorVersion: 26.7.0
+        operatorVersion: 26.7.1
       secret:
-        operatorVersion: 26.7.0
+        operatorVersion: 26.7.1
       spark-k8s:
-        operatorVersion: 26.7.0
+        operatorVersion: 26.7.1
       superset:
-        operatorVersion: 26.7.0
+        operatorVersion: 26.7.1
       trino:
-        operatorVersion: 26.7.0
+        operatorVersion: 26.7.1
       zookeeper:
-        operatorVersion: 26.7.0
+        operatorVersion: 26.7.1
   26.3:
     releaseDate: 2026-03-16
     description: The March 2026 release
